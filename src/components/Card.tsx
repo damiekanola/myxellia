@@ -1,6 +1,16 @@
 import Image from "next/image"
 
-const Card = ({label, total, activeAmount, archivedAmount,active, archived }) => {
+
+interface CardProps {
+  label: string;
+  total: string | number;          
+  activeAmount: string | number;
+  archivedAmount: string | number;
+  active: string;                  
+  archived: string;                
+}
+
+const Card: React.FC<CardProps>= ({label, total, activeAmount, archivedAmount,active, archived }) => {
   return (
       <div className=" border-[#E4E4E4] border rounded-2xl overflow-hidden">
           <div className=" bg-[#F9FAFB] p-4 border-b-[#E4E4E4] flex items-center justify-between">

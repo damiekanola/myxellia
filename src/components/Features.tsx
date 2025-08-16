@@ -1,6 +1,13 @@
 import Image from "next/image";
 
-const Features = ({label, desc, img}) => {
+interface FeaturesProps {
+  label: string;
+
+  desc: string;
+  img: string;
+}
+
+const Features: React.FC<FeaturesProps> = ({ label, desc, img }) => {
   return (
     <div className=" relative rounded-xl overflow-hidden w-[400px] h-[280px]">
       <Image src={img} alt="hot" fill className=" object-cover" />
