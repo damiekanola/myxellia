@@ -11,7 +11,17 @@ const Calendar = () => {
           <p className=" font-semibold text-white">Calendar</p>
         </div>
         <Image src={"/close.svg"} alt="icon" width={24} height={24} />
-      </div>
+          </div>
+          <div className=" px-6 pt-4">
+              <div>
+                  <p className=" font-semibold text-center text-white mb-6">November 2023</p>
+              </div>
+              <div>
+                  
+              <Image src={"/Cale.jpg"} alt="calendar" width={20} height={20} />
+              </div>
+              
+          </div>
     </div>
   );
 };
