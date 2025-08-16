@@ -1,0 +1,42 @@
+import React from "react";
+import Inflow from "./Inflow";
+
+const Overview = () => {
+  return (
+    <div className=" border-[#E4E4E4] rounded-xl border">
+      <div className=" px-5 py-3 border-b-[#E4E4E4] border-b">
+        <div className=" flex items-center justify-between mb-4">
+          <div className="">
+            <p className=" mb-3 font-semibold text-xl">Sales Overview</p>
+            <p className=" text-[#606060] text-sm">
+              Showing overview Jan 2022 - Sep 2022
+            </p>
+          </div>
+          <button className=" text-sm font-medium  border-[#E4E4E4] border rounded-3xl px-7 py-4 flex justify-center items-center">
+            View Transactions
+          </button>
+        </div>
+        <div className=" flex justify-end">
+          <ul className="flex items-center gap-3 text-[#3D3D3D]">
+            <li>1 week</li>
+            <li>1 Month</li>
+            <li className=" bg-[#F5F5F5] px-5 py-2 rounded-lg font-medium">
+              1 Year{" "}
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="flex py-5 px-5 ">
+        <div className=" grid grid-cols-2 gap-x-4 gap-y-4">
+          <Inflow />
+          <Inflow />
+          <Inflow />
+          <Inflow />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Overview;
