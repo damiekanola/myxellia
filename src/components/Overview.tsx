@@ -1,6 +1,13 @@
 import React from "react";
 import Inflow from "./Inflow";
 
+const inflowItems = [
+  { label: "Total Inflow", amount: "120,000,000.00", text: "#4545FE" },
+  { label: "MRR", amount: "50,000,000.00", text: "#12B76A" },
+  { label: "Commission Revenue", amount: "200,000,000.00", text:   "#14B8A6" },
+  { label: "GMV", amount: "100,000,000.00", text: "#F04438" },
+];
+
 const Overview = () => {
   return (
     <div className=" border-[#E4E4E4] rounded-xl border">
@@ -29,10 +36,14 @@ const Overview = () => {
 
       <div className="flex py-5 px-5 ">
         <div className=" grid grid-cols-2 gap-x-4 gap-y-4">
-          <Inflow />
-          <Inflow />
-          <Inflow />
-          <Inflow />
+          {inflowItems.map((items) => (
+            <Inflow
+              key={items.label}
+              label={items.label}
+              amount={items.amount}
+              text={items.text}
+            />
+          ))}
         </div>
       </div>
     </div>

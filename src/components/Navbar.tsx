@@ -1,4 +1,7 @@
+"use client";
 import Image from "next/image";
+import { useState } from "react";
+import { useModal } from "@/context/ModalContext";
 
 const navItems = [
   { label: "Dashboard", icon: "/homee.svg" },
@@ -9,26 +12,35 @@ const navItems = [
 ];
 
 const Navbar = () => {
+  const { openModal } = useModal();
+  const [selectedNav, setSelectedNav] = useState("Dashboard");
+
   return (
     <div className="">
       <div className=" bg-[#191919] px-[78px] py-7 flex items-center justify-between">
         <div className=" relative w-36 h-6 ">
           <Image src={"/myxellia.svg"} alt="logo" fill />
         </div>
-
+        <div className=" flex gap-5 items-center">
+          
         <div className=" flex gap-6 items-center">
           <Image src={"/notification.svg"} alt="not" width={25} height={25} />
-          <Image src={"/budget.svg"} alt="not" width={25} height={25} />
+          <Image src={"/budget.svg"} alt="not" width={25} height={25} onClick={openModal} />
           <Image src={"/calendar.svg"} alt="not" width={26} height={26} />
           <Image src={"/notif.svg"} alt="not" width={26} height={26} />
         </div>
+        <Image src={"/Avatar.svg"} alt="not" width={40} height={40} />
+</div>
       </div>
 
       <div className=" bg-white px-[78px] py-4 flex items-center justify-between border-b border-b-[#F4F4F5]">
         {navItems.map((item) => (
           <div
             key={item.label}
-            className=" flex items-center gap-2 bg-[#F4F4F5] px-6 py-2 rounded-lg"
+            className={`flex items-center gap-2  px-6 py-2 rounded-lg ${
+              selectedNav == item.label ? "bg-[#F4F4F5]" : " "
+            }`}
+            onClick={() => setSelectedNav(item.label)}
           >
             <Image src={item.icon} alt={item.label} width={20} height={20} />
             <p className=" text-sm">{item.label}</p>

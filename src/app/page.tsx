@@ -2,6 +2,9 @@ import Navbar from "@/components/Navbar";
 import Features from "@/components/Features";
 import Overview from "@/components/Overview";
 import Card from "@/components/Card";
+import Budget from "@/components/Budget";
+
+import { cardHeaders, featuresHeaders } from "@/lib/constants";
 
 export default function Home() {
   return (
@@ -14,15 +17,26 @@ export default function Home() {
             <Overview />
           </div>
           <div className=" col-span-1 grid grid-cols-1 gap-5">
-            <Card />
-            <Card />
+            {cardHeaders.map((header) => (
+              <Card
+                key={header.label}
+                label={header.label}
+                activeAmount={header.active.number}
+                archivedAmount={header.archived.number}
+                total={header.total}
+                active={header.active.label}
+                archived={header.archived.label}
+              />
+            ))}
           </div>
         </div>
         <div className=" flex items-center justify-between gap-4 mt-5">
-
-          <Features />
-          <Features /><Features />
+          {featuresHeaders.map((features) => (
+            <Features key={features.label} label={features.label} desc={features.description} img={features.image}  />
+          ))}
         </div>
+
+        <Budget />
       </main>
     </div>
   );
