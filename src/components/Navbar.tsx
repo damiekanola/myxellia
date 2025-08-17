@@ -3,6 +3,7 @@ import Image from "next/image";
 import { useState } from "react";
 import { useModal } from "@/context/ModalContext";
 
+
 const navItems = [
   { label: "Dashboard", icon: "/homee.svg" },
   { label: "Listings", icon: "/listings.svg" },
@@ -12,28 +13,46 @@ const navItems = [
 ];
 
 const Navbar = () => {
-  const { openModal } = useModal();
+  const { openBudgetModal, openCalendar } = useModal();
   const [selectedNav, setSelectedNav] = useState("Dashboard");
+  // const [isOpen, setIsOpen] = useState(false);
 
   return (
     <div className="">
-      <div className=" bg-[#191919] px-[78px] py-7 flex items-center justify-between">
+      <div className=" bg-[#191919] ">
+        <div className="mx-auto w-[90%] py-7 flex items-center justify-between">
+
         <div className=" relative w-36 h-6 ">
           <Image src={"/myxellia.svg"} alt="logo" fill />
         </div>
         <div className=" flex gap-5 items-center">
-          
-        <div className=" flex gap-6 items-center">
-          <Image src={"/notification.svg"} alt="not" width={25} height={25} />
-          <Image src={"/budget.svg"} alt="not" width={25} height={25} onClick={openModal} />
-          <Image src={"/calendar.svg"} alt="not" width={26} height={26} />
-          <Image src={"/notif.svg"} alt="not" width={26} height={26} />
+          <div className=" flex gap-6 items-center">
+            <Image src={"/notification.svg"} alt="not" width={25} height={25} />
+            <Image
+              src={"/budget.svg"}
+              alt="not"
+              width={25}
+              height={25}
+              onClick={openBudgetModal}
+            />
+            <Image
+              src={"/calendar.svg"}
+              alt="not"
+              width={26}
+              height={26}
+              onClick={openCalendar}
+            />
+            <Image src={"/notif.svg"} alt="not" width={26} height={26} />
+          </div>
+          <Image src={"/Avatar.svg"} alt="not" width={40} height={40} />
         </div>
-        <Image src={"/Avatar.svg"} alt="not" width={40} height={40} />
-</div>
+        </div>
       </div>
 
-      <div className=" bg-white px-[78px] py-4 flex items-center justify-between border-b border-b-[#F4F4F5]">
+      {/* <Calendar isOpen={isOpen} setIsOpen={setIsOpen} /> */}
+      <div className=" bg-white ">
+        
+      <div className="mx-auto w-[90%] py-4 flex items-center justify-between border-b border-b-[#F4F4F5]">
         {navItems.map((item) => (
           <div
             key={item.label}
@@ -54,10 +73,11 @@ const Navbar = () => {
             name=""
             id=""
             placeholder="Search listings, users here..."
-            className=" placeholder:text-sm"
+            className=" placeholder:text-sm active:outline-none"
           />
         </div>
       </div>
+</div>
     </div>
   );
 };

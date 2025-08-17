@@ -3,14 +3,17 @@ import Features from "@/components/Features";
 import Overview from "@/components/Overview";
 import Card from "@/components/Card";
 import Budget from "@/components/Budget";
+import Calendar from "@/components/Calendar";
+
 
 import { cardHeaders, featuresHeaders } from "@/lib/constants";
 
 export default function Home() {
   return (
-    <div className=" bg-white">
+    <div className=" bg-white relative">
       <Navbar />
-      <main className="px-[78px] mt-3">
+      <Calendar />
+      <main className="w-[90%] mx-auto mt-3">
         <h2 className=" font-semibold text-xl mb-4">Welcome,Ahmed</h2>
         <div className=" grid grid-cols-3 gap-5">
           <div className=" col-span-2">
@@ -32,12 +35,18 @@ export default function Home() {
         </div>
         <div className=" flex items-center justify-between gap-4 mt-5">
           {featuresHeaders.map((features) => (
-            <Features key={features.label} label={features.label} desc={features.description} img={features.image}  />
+            <Features
+              key={features.label}
+              label={features.label}
+              desc={features.description}
+              img={features.image}
+            />
           ))}
         </div>
 
         <Budget />
       </main>
+      {/* <Example /> */}
     </div>
   );
 }

@@ -5,17 +5,23 @@ import Image from "next/image";
 import { useModal } from "@/context/ModalContext";
 
 const Budget = () => {
-  const { isOpen, closeModal } = useModal();
+  const { isBudgetModalOpen, closeBudgetModal } = useModal();
 
-  if (!isOpen) return null;
+  if (!isBudgetModalOpen) return null;
   return (
     <div
       className="fixed inset-0 flex items-center justify-center bg-black/50 z-50"
-      onClick={closeModal}
+      onClick={closeBudgetModal}
     >
       <div className=" rounded-2xl w-[430px] overflow-hidden">
         <div className=" bg-[#0C2841] border-b border-b-[#E4E4E7] h-[200px] px-5 pt-6 relative w-full">
-          <Image src={"/sketch.png"} alt="sketch" fill className=" object-contain"/>
+          <Image
+    src="/sketch.png"
+    alt="sketch"
+    className="w-full h-full object-contain"
+    width={400}   // give some natural size
+    height={200} 
+  />
         </div>
         <div className=" bg-white px-10 py-6 space-y-5">
           <div className=" gap-3 flex items-center">

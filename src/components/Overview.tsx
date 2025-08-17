@@ -1,11 +1,12 @@
+"use client"
 import React from "react";
 import Inflow from "./Inflow";
-
+import Chart from "./Chart";
 const inflowItems = [
-  { label: "Total Inflow", amount: "120,000,000.00", text: "#4545FE" },
-  { label: "MRR", amount: "50,000,000.00", text: "#12B76A" },
-  { label: "Commission Revenue", amount: "200,000,000.00", text:   "#14B8A6" },
-  { label: "GMV", amount: "100,000,000.00", text: "#F04438" },
+  { label: "Total Inflow", amount: "120,000,000.00", text: "#4545FE", percent:2.5, icon:"/upgreen.svg" },
+  { label: "MRR", amount: "50,000,000.00", text: "#12B76A",percent:2.5, icon:"/upgreen.svg" },
+  { label: "Commission Revenue", amount: "200,000,000.00", text:   "#14B8A6" , percent:0.5, icon:"/downteal.svg"},
+  { label: "GMV", amount: "100,000,000.00", text: "#F04438", percent:0.5, icon:"/downred.svg" },
 ];
 
 const Overview = () => {
@@ -34,14 +35,18 @@ const Overview = () => {
         </div>
       </div>
 
-      <div className="flex py-5 px-5 ">
+      <div className="py-5 px-5 gap-5 flex items-end">
+        {/* <Example /> */}
+<Chart />
         <div className=" grid grid-cols-2 gap-x-4 gap-y-4">
           {inflowItems.map((items) => (
             <Inflow
-              key={items.label}
-              label={items.label}
-              amount={items.amount}
-              text={items.text}
+            key={items.label}
+            label={items.label}
+            amount={items.amount}
+            text={items.text}
+            percent={items.percent}
+            icon={items.icon}
             />
           ))}
         </div>
