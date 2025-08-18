@@ -28,15 +28,15 @@ const Overview = () => {
           <ul className="flex items-center gap-3 text-[#3D3D3D]">
             <li>1 week</li>
             <li>1 Month</li>
-            <li className=" bg-[#F5F5F5] px-5 py-2 rounded-lg font-medium">
+            <li className=" bg-[#F5F5F5] px-5 py-2 rounded-lg font-medium text-[#3D3D3D]">
               1 Year{" "}
             </li>
           </ul>
         </div>
       </div>
 
-      <div className="py-5 pl-2 pr-5 gap-5 flex items-end">
-        {/* <Example /> */}
+      <div className="py-4 pl-2 pr-5 gap-2.5 flex items-center">
+        
 <Chart />
         <div className=" grid grid-cols-2 gap-x-4 gap-y-4 flex-1">
           {inflowItems.map((items) => (

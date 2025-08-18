@@ -16,7 +16,7 @@ export default function Home() {
       <Calendar />
       <main className="w-[90%] mx-auto mt-3">
         <h2 className=" font-semibold text-xl mb-4">Welcome,Ahmed</h2>
-        <div className=" grid grid-cols-3 gap-5">
+        <div className=" grid grid-cols-3 gap-5 items-start">
           <div className=" col-span-2">
             <Overview />
           </div>

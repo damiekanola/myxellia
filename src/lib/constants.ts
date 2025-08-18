@@ -3,7 +3,7 @@ export const cardHeaders = [
     label: "Listings Overview",
     total: "1.8k",
     active: { label: "Active", number: "80" },
-    archived: { label: "archived", number: "1K" },
+    archived: { label: "Archived", number: "1K" },
   },
   {
     label: "Users Overview",

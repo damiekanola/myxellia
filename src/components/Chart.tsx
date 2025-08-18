@@ -1,11 +1,12 @@
-import React from "react";
+import Image from "next/image";
 
 const Chart = () => {
   return (
-    <div>
+    <div className=" flex-1 w-full h-full flex items-center gap-1.5 justify-between">
+      <Image  src={"/left-chart.svg"} alt="left" width={14} height={14}/>
       <svg
-        width="300"
-        height="148"
+       
+        className=" w-full h-full"
         viewBox="0 0 355 163"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
@@ -99,6 +100,7 @@ const Chart = () => {
           fill="#919191"
         />
       </svg>
+      <Image  src={"/right-chart.svg"} alt="left" width={14} height={14}/>
     </div>
   );
 };
