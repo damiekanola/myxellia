@@ -73,7 +73,7 @@ const Navbar = () => {
             name=""
             id=""
             placeholder="Search listings, users here..."
-            className=" placeholder:text-sm active:outline-none"
+            className=" placeholder:text-sm active:outline-none outline-none focus:outline-none"
           />
         </div>
       </div>

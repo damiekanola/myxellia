@@ -35,10 +35,10 @@ const Overview = () => {
         </div>
       </div>
 
-      <div className="py-5 px-5 gap-5 flex items-end">
+      <div className="py-5 pl-2 pr-5 gap-5 flex items-end">
         {/* <Example /> */}
 <Chart />
-        <div className=" grid grid-cols-2 gap-x-4 gap-y-4">
+        <div className=" grid grid-cols-2 gap-x-4 gap-y-4 flex-1">
           {inflowItems.map((items) => (
             <Inflow
             key={items.label}

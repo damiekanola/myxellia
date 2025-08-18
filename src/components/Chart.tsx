@@ -4,8 +4,8 @@ const Chart = () => {
   return (
     <div>
       <svg
-        width="355"
-        height="163"
+        width="300"
+        height="148"
         viewBox="0 0 355 163"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
