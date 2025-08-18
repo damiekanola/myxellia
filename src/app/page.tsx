@@ -6,6 +6,7 @@ import Budget from "@/components/Budget";
 import Calendar from "@/components/Calendar";
 
 
+
 import { cardHeaders, featuresHeaders } from "@/lib/constants";
 
 export default function Home() {
