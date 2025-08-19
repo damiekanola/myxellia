@@ -16,7 +16,7 @@ const Inflow: React.FC<InflowProps> = ({
   icon,
 }) => {
   return (
-    <div className=" border border-[#E4E4E4] rounded-xl p-3 break-words">
+    <div className=" border border-[#E4E4E4] rounded-xl p-3 break-words w-full">
       <p style={{ color: text }} className={`text-lg font-semibold`}>
         ₦{amount}
       </p>

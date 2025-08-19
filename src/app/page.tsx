@@ -11,16 +11,16 @@ import { cardHeaders, featuresHeaders } from "@/lib/constants";
 
 export default function Home() {
   return (
-    <div className=" bg-white relative">
+    <div className=" bg-white relative h-screen">
       <Navbar />
       <Calendar />
       <main className="w-[90%] mx-auto mt-3">
         <h2 className=" font-semibold text-xl mb-4">Welcome,Ahmed</h2>
-        <div className=" grid grid-cols-3 gap-5 items-start">
-          <div className=" col-span-2">
+        <div className=" grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className=" md:col-span-2">
             <Overview />
           </div>
-          <div className=" col-span-1 grid grid-cols-1 gap-5">
+          <div className=" md:col-span-1 grid grid-cols-1 gap-5 w-full">
             {cardHeaders.map((header) => (
               <Card
                 key={header.label}
@@ -34,7 +34,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <div className=" flex items-center justify-between gap-4 mt-5">
+        <div className="flex md:flex-row flex-col items-center gap-4 mt-5 w-full">
           {featuresHeaders.map((features) => (
             <Features
               key={features.label}

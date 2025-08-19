@@ -9,7 +9,7 @@ interface FeaturesProps {
 
 const Features: React.FC<FeaturesProps> = ({ label, desc, img }) => {
   return (
-    <div className=" relative rounded-xl overflow-hidden w-[400px] h-[280px]">
+    <div className="rounded-xl overflow-hidden w-full h-[280px] relative">
       <Image src={img} alt="hot" fill className=" object-cover" />
 
       <div className=" absolute inset-0 bg-gradient-to-b from-black/5  to-black/60" />

@@ -12,7 +12,7 @@ interface CardProps {
 
 const Card: React.FC<CardProps>= ({label, total, activeAmount, archivedAmount,active, archived }) => {
   return (
-      <div className=" border-[#E4E4E4] border rounded-2xl overflow-hidden ">
+      <div className=" border-[#E4E4E4] border rounded-2xl overflow-hidden w-full">
           <div className=" bg-[#F9FAFB] p-4 border-b-[#E4E4E4] flex items-center justify-between">
               <div className=" flex items-center gap-2.5">
                   <Image src={"/solarhome.svg"} alt="home" width={24} height={24} />

@@ -36,7 +36,7 @@ const Calendar= ({ }) => {
           onClick={closeCalendar}
         />
       </div>
-      <div className=" px-6 pt-4 bg-[#0D0D0D] flex flex-col h-[calc(100%-56px)]">
+      <div className=" px-6 pt-4 bg-[#0D0D0D] h-[calc(100vh-56px)] flex flex-col">
         <div className=" flex items-center justify-center gap-5 pb-6">
           <Image src={"/arrow-left.svg"} alt="icon" width={24} height={24} />
           <p className=" font-semibold text-white">

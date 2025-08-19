@@ -13,7 +13,7 @@ const Budget = () => {
       className="fixed inset-0 flex items-center justify-center bg-black/50 z-50"
       onClick={closeBudgetModal}
     >
-      <div className=" rounded-2xl w-[430px] overflow-hidden">
+      <div className=" rounded-2xl w-full max-w-[430px] overflow-hidden">
         <div className=" bg-[#0C2841] border-b border-b-[#E4E4E7] h-[200px] px-5 pt-6 relative w-full">
           <Image
     src="/sketch.png"
